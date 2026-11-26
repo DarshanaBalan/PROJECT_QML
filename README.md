@@ -43,26 +43,18 @@ git commit -m "Add Qt QML login to home auth flow demo"
 
 Create a new repository on [GitHub](https://github.com/new) (empty, no README).
 
-Then link and push (replace `YOUR_USER` and `REPO_NAME`):
+This project is pushed to **one** GitHub repo (not `qt-auth-flow` as a separate repo name):
 
 ```bash
+cd /home/darshana/darshana-ats-resume/qt-auth-flow
 git branch -M main
-git remote add origin https://github.com/YOUR_USER/REPO_NAME.git
+git remote set-url origin https://github.com/DarshanaBalan/PROJECT_QML.git
+# If you have no remote yet: git remote add origin https://github.com/DarshanaBalan/PROJECT_QML.git
+git remote -v
 git push -u origin main
 ```
 
-If you use SSH:
-
-```bash
-git remote add origin git@github.com:YOUR_USER/REPO_NAME.git
-git push -u origin main
-```
-
-With GitHub CLI:
-
-```bash
-gh repo create REPO_NAME --public --source=. --remote=origin --push
-```
+Use a GitHub **Personal Access Token** as the password when prompted (not `YOUR_USERNAME` in the URL, and not the app’s `demo1234` password).
 
 ## Ideas to extend
 
