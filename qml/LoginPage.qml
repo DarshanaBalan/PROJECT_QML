@@ -70,7 +70,7 @@ Page {
                     Layout.fillWidth: true
                     placeholderText: "Email"
                     text: "demo@example.com"
-                    inputMethodHints: Qt.ImapEmailCharacters
+                    inputMethodHints: Qt.ImhEmailCharactersOnly
                     onTextChanged: auth.clearError()
                 }
 
